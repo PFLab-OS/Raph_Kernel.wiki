@@ -1,7 +1,7 @@
 now printing...
 
 
-## memo
+## memo(for developers)
 
 ### which commit should I choose to test Raph_Kernel?
 
