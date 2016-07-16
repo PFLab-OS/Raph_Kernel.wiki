@@ -9,3 +9,4 @@ now printing...
 * branch: demo
 * enable to test ARP loopback
 * polling based ethernet driver
+* socket based interface(not fast enough)
