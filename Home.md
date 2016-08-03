@@ -1,6 +1,3 @@
-now printing...
-
-
 # About Raph Kernel
 
 Raph Kernel is a small kernel which runs on x86-64.
